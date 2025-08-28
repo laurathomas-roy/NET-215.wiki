@@ -106,6 +106,8 @@ Switching to Statistics > Flow graph:
 
 ### Q4
 
+<img width="795" height="530" alt="{tcp stream}" src="https://github.com/user-attachments/assets/02269d8f-47c6-444b-bd51-8a8ad72fc5f4" />
+
 Bonus Question: Last, click on the Analyze tab at the top.
 Follow TCP stream
 
