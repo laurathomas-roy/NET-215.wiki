@@ -1,6 +1,6 @@
 ### Q1
 
-[packet capture]https://github.com/user-attachments/assets/7afeb848-9187-4d9d-9aa8-b484b919bc1e)
+![packet capture](https://github.com/user-attachments/assets/7afeb848-9187-4d9d-9aa8-b484b919bc1e)
 
 **In the first packet, what is the source (browser) IP address?**
 - The source IP address for the first packet is 145.254.160.237.
@@ -83,8 +83,10 @@ Switching to Statistics > Protocol Hierarchy:
 Switching to Statistics > Packet Lengths:
 
 **What was the most common packet length category?**
+- 40-79
 
 **What was the second most common packet length category?**
+- 1280-2559
 
 `This packet lengths are common in most networking environments.  The maximum packet size for Ethernet is 1500bytes.  Note that all TCP traffic has associated acknowledgement (ACK) packets which have no data, just the TCP and IP headers.  Thus their packet length is 40 and total frame (Ethernet) size of 54.`
 
@@ -93,30 +95,30 @@ Switching to Statistics > Packet Lengths:
 Switching to Statistics > I/O graph:
 
 **How much time elapsed during the conversation (number of seconds)?**
+- 30
 
 **In what second was did the peak of traffic start?**
+- 2
 
 **How many packets per second was the peak traffic?**
+- 10
 
-<img width="1244" height="888" alt="{flow graph}" src="https://github.com/user-attachments/assets/52fa61ec-d4b5-4d19-861e-8c5b9a3fd2c6" />
+![](https://github.com/user-attachments/assets/52fa61ec-d4b5-4d19-861e-8c5b9a3fd2c6)
 
 Switching to Statistics > Flow graph:
 
 **The diagram shows the TCP ports involved.  The server used port 80 for sending and receiving data. What port did the browser use?**
+- 3372
 
 ### Q4
 
 <img width="795" height="530" alt="{tcp stream}" src="https://github.com/user-attachments/assets/02269d8f-47c6-444b-bd51-8a8ad72fc5f4" />
 
 Bonus Question: Last, click on the Analyze tab at the top.
-Follow TCP stream
 
-This gives the data send during  the entire conversation
+**What is the content of the page? - describe what information was on it. What date was the page last modified?**
 
-Use the option to Save  it as one.html
+On the page, the top segment is the client requests, as seen in red. These are sent to the server. The bottom segment in blue is the server response to the client, sent back to the client. Looking at the webpage itself, I can see the request at the top, and then a working site written in HTML below. I am able to redirect to some links on the website, which is a site for Ethereal Download. Looking at the HTML on the Follow TCP Stream, I can see that the page was last modified Tue, 20 Apr 2004 13:17:00 GMT.
 
-Open one.html in a web browser
 
-What is the content of the page? - describe what information was on it.
-
-What date was the page last modified?
+**This concludes my work for this lab!**
