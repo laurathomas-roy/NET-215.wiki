@@ -1,6 +1,6 @@
 ### Q1
 
-<img width="1239" height="299" alt="{wireshark capture}" src="https://github.com/user-attachments/assets/7afeb848-9187-4d9d-9aa8-b484b919bc1e" />
+[packet capture]https://github.com/user-attachments/assets/7afeb848-9187-4d9d-9aa8-b484b919bc1e)
 
 **In the first packet, what is the source (browser) IP address?**
 - The source IP address for the first packet is 145.254.160.237.
