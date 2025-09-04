@@ -4,7 +4,7 @@ This is my Wiki for NET-215!
 ## Module 1 - 
 * [[Lab 1-2: Intro to Wireshark]]
 ## Module 2 - 
-* 
+* [[Lab 2-1: OSI Observation Capture]]
 ## Module 3 - 
 * 
 
