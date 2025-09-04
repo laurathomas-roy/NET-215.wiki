@@ -59,12 +59,12 @@ My neighbor’s MAC address is `1c:69:7a:a6:49:5d`. I believe the ping failed du
 
 **The field in the Ethernet header that indicates the next header:** 
 
-> eth.type or Type
+`eth.type or Type`
 
 **The field in the IPv4 header that indicates the next layer's header:**
 
-> ip.proto or Protocol
+`ip.proto or Protocol`
 
 **Looking @ the first 6 bytes in the packet: what is the purpose/role of these bytes?**
 
-> The first 6 bytes are for determining or establishing the Destination address in the Ethernet II header.
+`The first 6 bytes are for determining or establishing the Destination address in the Ethernet II header.`
