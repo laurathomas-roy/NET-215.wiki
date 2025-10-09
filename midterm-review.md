@@ -1,0 +1,1 @@
+- hops only happen when they go through routers
