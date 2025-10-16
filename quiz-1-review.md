@@ -1,6 +1,6 @@
 People Do Not Teach Smart People Acronyms
 
-Physical, Data-Link, Network, Transfer, Session, Presentation, Application
+Physical, Data-Link, Network, Transport, Session, Presentation, Application
 
 fibre optic: layer 1
 
